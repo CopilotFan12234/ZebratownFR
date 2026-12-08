@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dskvl324t55w1"]
+
+[ext_resource type="Script" uid="uid://clx5o3i30604f" path="res://src/entities/scripts/compositions/hurtbox.gd" id="1_xdbmm"]
+
+[node name="Hurtbox" type="Area2D" unique_id=905791640]
+visibility_layer = 0
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("1_xdbmm")
+
+[node name="HurtboxCollider" type="CollisionShape2D" parent="." unique_id=527912532]

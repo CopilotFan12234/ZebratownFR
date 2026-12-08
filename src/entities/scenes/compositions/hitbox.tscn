@@ -4,3 +4,5 @@
 
 [node name="Hitbox" type="Area2D" unique_id=46206610]
 script = ExtResource("1_dixh3")
+
+[node name="HitboxCollider" type="CollisionShape2D" parent="." unique_id=231756005]
