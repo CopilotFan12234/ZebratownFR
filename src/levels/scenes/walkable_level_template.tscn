@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://1ey3iaftolgu"]
+
+[ext_resource type="Script" uid="uid://dg4wpcefodsnu" path="res://src/levels/scripts/exit_area.gd" id="2_46pir"]
+
+[node name="WalkableLevelTemplate" type="Node2D" unique_id=1809394564]
+
+[node name="PlayerSpawnPosition" type="Marker2D" parent="." unique_id=447464208]
+
+[node name="TileMapLayers" type="Node2D" parent="." unique_id=1937049161]
+
+[node name="Ground" type="TileMapLayer" parent="TileMapLayers" unique_id=1555269097]
+
+[node name="GroundDecorations" type="TileMapLayer" parent="TileMapLayers" unique_id=861715569]
+
+[node name="Objects" type="Node2D" parent="." unique_id=1421035936]
+
+[node name="Entities" type="Node2D" parent="." unique_id=512322084]
+
+[node name="exit_area" type="Area2D" parent="." unique_id=468097745]
+script = ExtResource("2_46pir")
+metadata/_custom_type_script = "uid://dg4wpcefodsnu"

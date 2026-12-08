@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="level_entries" format=3 uid="uid://jw4lod00nvrj"]
+
+[ext_resource type="Script" uid="uid://c57eobecty7ik" path="res://src/levels/data/level_entry.gd" id="1_3y2ft"]
+[ext_resource type="Script" uid="uid://oduuuaem5352" path="res://src/levels/data/level_entries.gd" id="2_wh8mr"]
+
+[sub_resource type="Resource" id="Resource_n0m47"]
+script = ExtResource("1_3y2ft")
+level_name = "Test level 1"
+level_path = "res://src/levels/scenes/test_level_1.tscn"
+metadata/_custom_type_script = "uid://c57eobecty7ik"
+
+[sub_resource type="Resource" id="Resource_w7102"]
+script = ExtResource("1_3y2ft")
+level_name = "Test level 2"
+level_path = "res://src/levels/scenes/test_level_2.tscn"
+metadata/_custom_type_script = "uid://c57eobecty7ik"
+
+[resource]
+script = ExtResource("2_wh8mr")
+game_level_entries = Array[ExtResource("1_3y2ft")]([SubResource("Resource_n0m47"), SubResource("Resource_w7102")])
+metadata/_custom_type_script = "uid://oduuuaem5352"

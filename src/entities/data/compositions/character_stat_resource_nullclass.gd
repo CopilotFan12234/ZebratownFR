@@ -1,0 +1,2 @@
+extends character_stat_resource
+class_name character_stat_nullclass

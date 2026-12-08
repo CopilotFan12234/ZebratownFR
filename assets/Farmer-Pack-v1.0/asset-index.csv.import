@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bhosf651i5f48"
+
+[deps]
+
+files=["res://assets/Farmer-Pack-v1.0/asset-index.width.translation", "res://assets/Farmer-Pack-v1.0/asset-index.height.translation", "res://assets/Farmer-Pack-v1.0/asset-index.square.translation", "res://assets/Farmer-Pack-v1.0/asset-index.frames.translation"]
+
+source_file="res://assets/Farmer-Pack-v1.0/asset-index.csv"
+dest_files=["res://assets/Farmer-Pack-v1.0/asset-index.width.translation", "res://assets/Farmer-Pack-v1.0/asset-index.height.translation", "res://assets/Farmer-Pack-v1.0/asset-index.square.translation", "res://assets/Farmer-Pack-v1.0/asset-index.frames.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

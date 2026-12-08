@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://chpi0gjm3d8xs"]
+
+[ext_resource type="Script" uid="uid://c6lia57m1swc2" path="res://src/entities/scripts/compositions/state_machine.gd" id="1_q8u1e"]
+
+[node name="Character" type="CharacterBody2D" unique_id=605435686]
+
+[node name="CharacterSprite" type="Sprite2D" parent="." unique_id=442465122]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1549755707]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1838275078]
+
+[node name="state_machine" type="Node" parent="." unique_id=460294578]
+script = ExtResource("1_q8u1e")
+metadata/_custom_type_script = "uid://c6lia57m1swc2"

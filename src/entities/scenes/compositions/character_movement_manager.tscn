@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmp5wp5icxhxb"]
+
+[ext_resource type="Script" uid="uid://2x5b23qb6534" path="res://src/entities/scripts/compositions/character_movement_manager.gd" id="1_d76uh"]
+
+[node name="CharacterMovementManager" type="Node" unique_id=2080780916]
+script = ExtResource("1_d76uh")

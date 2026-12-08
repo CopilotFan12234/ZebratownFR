@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dpx1gfgqaht0e"]
+
+[ext_resource type="Script" uid="uid://dsbwctqwupyjc" path="res://src/entities/scripts/stat_character.gd" id="1_u0gmm"]
+[ext_resource type="Script" uid="uid://cquyknq2sio38" path="res://src/entities/data/compositions/character_stat_resource.gd" id="2_c7se2"]
+
+[sub_resource type="Resource" id="Resource_3y2ft"]
+script = ExtResource("2_c7se2")
+stat_identifier = 1
+stat_value = 100
+metadata/_custom_type_script = "uid://cquyknq2sio38"
+
+[sub_resource type="Resource" id="Resource_wh8mr"]
+script = ExtResource("2_c7se2")
+stat_value = 120
+metadata/_custom_type_script = "uid://cquyknq2sio38"
+
+[node name="stat_character" type="CharacterBody2D" unique_id=1798352379]
+script = ExtResource("1_u0gmm")
+character_stats = Array[ExtResource("2_c7se2")]([SubResource("Resource_3y2ft"), SubResource("Resource_wh8mr")])
+metadata/_custom_type_script = "uid://dsbwctqwupyjc"
+
+[node name="StatUsingNodesRoot" type="Node" parent="." unique_id=1347188137]
