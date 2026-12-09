@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://c48a780c4tv60"]
-
-[ext_resource type="Script" uid="uid://c6lia57m1swc2" path="res://src/entities/scripts/compositions/state_machine.gd" id="1_ylt2q"]
-
-[node name="StateMachine" type="Node" unique_id=1270963677 node_paths=PackedStringArray("character_states")]
-script = ExtResource("1_ylt2q")
-character_states = [null, null]

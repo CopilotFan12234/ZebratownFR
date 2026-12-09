@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://dgfc1qfqngt6x"]
-
-[ext_resource type="Script" uid="uid://b2yj1atthpk0v" path="res://src/entities/scripts/compositions/character_state.gd" id="1_rw16j"]
-
-[node name="CharacterState" type="Node" unique_id=1451401804]
-script = ExtResource("1_rw16j")
