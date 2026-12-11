@@ -1,11 +1,10 @@
 extends Area2D
-class_name hurtbox
 
-@export var health_manager_node: health_manager
+@export var health_manager: health_manager
 
-func _ready() -> void:
-	area_entered.connect(_on_area_entered)
-
-func _on_area_entered(hitbox_node: Area2D) -> void:
-	health_manager_node.change_health(hitbox_node.node_stat_value)
-	print(hitbox_node.node_stat_value)
+func _on_area_entered(possible_hitbox: Area2D) -> void:
+	if not possible_hitbox is hitbox:
+		push_error("Possible hitbox was not hitbox")
+		return
+	
+	health_manager.change_health(possible_hitbox.strength_stat.stat_value)

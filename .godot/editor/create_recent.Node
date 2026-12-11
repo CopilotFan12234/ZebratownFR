@@ -1,8 +1,6 @@
-Node2D
-Node
-CollisionShape2D
 Area2D
-hurtbox
-health_manager
-stat_component
+Node
+Camera2D
+Node2D
+CollisionShape2D
 hitbox

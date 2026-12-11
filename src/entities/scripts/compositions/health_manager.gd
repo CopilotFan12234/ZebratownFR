@@ -1,11 +1,7 @@
-extends Istat_using_node
+extends Node
 class_name health_manager
 
-@export var max_health: int
-@onready var health := max_health
+@export var character_health: character_stat_resource
 
-func _ready() -> void:
-	node_stat_type = character_stat_type.stat_type.health
-
-func change_health(amount_changed: int) -> void:
-	health += amount_changed
+func change_health(health_change: int) -> void:
+	character_health.stat_value += health_change

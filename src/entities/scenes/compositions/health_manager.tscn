@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://cxei76ygnoxcc"]
 
 [ext_resource type="Script" uid="uid://clexm1wqn6uwj" path="res://src/entities/scripts/compositions/health_manager.gd" id="1_aq04u"]
+[ext_resource type="Script" uid="uid://cquyknq2sio38" path="res://src/entities/data/compositions/character_stat_resource.gd" id="2_iy8kx"]
 
-[node name="HealthManager" type="Node" unique_id=1668621047]
+[sub_resource type="Resource" id="Resource_iy8kx"]
+script = ExtResource("2_iy8kx")
+metadata/_custom_type_script = "uid://cquyknq2sio38"
+
+[node name="Health manager" type="Node" unique_id=1864611806]
 script = ExtResource("1_aq04u")
+character_health = SubResource("Resource_iy8kx")
