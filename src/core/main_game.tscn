@@ -4,6 +4,11 @@
 [ext_resource type="Script" uid="uid://byuuhob41sjbh" path="res://src/levels/scripts/level_manager.gd" id="2_bsx2m"]
 [ext_resource type="PackedScene" uid="uid://cwtjvsm6iyhv" path="res://src/entities/scenes/player/player.tscn" id="2_bycoy"]
 [ext_resource type="PackedScene" uid="uid://bn4qoi3heg0v2" path="res://src/levels/scenes/test_level_1.tscn" id="3_bycoy"]
+[ext_resource type="Script" uid="uid://dsbwctqwupyjc" path="res://src/entities/scripts/compositions/stat_component.gd" id="5_rt44x"]
+[ext_resource type="Script" uid="uid://clexm1wqn6uwj" path="res://src/entities/scripts/compositions/health_manager.gd" id="6_nx426"]
+[ext_resource type="Script" uid="uid://clx5o3i30604f" path="res://src/entities/scripts/compositions/hurtbox.gd" id="7_qhv2s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qhv2s"]
 
 [node name="MainGame" type="Node" unique_id=679738928 node_paths=PackedStringArray("level_manager", "entities", "systems", "player_node", "player_ui", "pause_manager", "debug_overlay")]
 process_mode = 3
@@ -66,3 +71,21 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+
+[node name="stat_component" type="Node" parent="." unique_id=825726087]
+script = ExtResource("5_rt44x")
+metadata/_custom_type_script = "uid://dsbwctqwupyjc"
+
+[node name="health_manager" type="Node" parent="stat_component" unique_id=1881593897]
+script = ExtResource("6_nx426")
+max_health = 50
+metadata/_custom_type_script = "uid://clexm1wqn6uwj"
+
+[node name="hurtbox" type="Area2D" parent="stat_component" unique_id=819389713 node_paths=PackedStringArray("health_manager_node")]
+script = ExtResource("7_qhv2s")
+health_manager_node = NodePath("../health_manager")
+metadata/_custom_type_script = "uid://clx5o3i30604f"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="stat_component/hurtbox" unique_id=1578959318]
+position = Vector2(70, -4)
+shape = SubResource("RectangleShape2D_qhv2s")

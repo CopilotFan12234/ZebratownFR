@@ -4,9 +4,19 @@
 [ext_resource type="Script" uid="uid://c2vhbq2ig504n" path="res://src/entities/scripts/player/player.gd" id="2_vt6n5"]
 [ext_resource type="Texture2D" uid="uid://c75ejffq5kyx0" path="res://assets/Farmer-Pack-v1.0/farmer/idle-back.png" id="3_muk8e"]
 [ext_resource type="Script" uid="uid://dw7mxursspw41" path="res://src/entities/scripts/player/player_position_setter.gd" id="4_216hs"]
+[ext_resource type="Script" uid="uid://dsbwctqwupyjc" path="res://src/entities/scripts/compositions/stat_component.gd" id="5_kc5mp"]
+[ext_resource type="Script" uid="uid://cquyknq2sio38" path="res://src/entities/data/compositions/character_stat_resource.gd" id="6_x5qmc"]
+[ext_resource type="PackedScene" uid="uid://bw6al36ned67t" path="res://src/entities/scenes/compositions/hitbox.tscn" id="7_x5qmc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d02ur"]
 size = Vector2(18, 29)
+
+[sub_resource type="Resource" id="Resource_g44rq"]
+script = ExtResource("6_x5qmc")
+metadata/_custom_type_script = "uid://cquyknq2sio38"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x5qmc"]
+radius = 11.0
 
 [node name="Player" unique_id=605435686 node_paths=PackedStringArray("character_sprite", "animation_player", "collision_shape_2d", "character_state_machine") instance=ExtResource("1_4m8ck")]
 script = ExtResource("2_vt6n5")
@@ -29,3 +39,17 @@ shape = SubResource("RectangleShape2D_d02ur")
 [node name="PlayerPositionSetter" type="Node" parent="." index="4" unique_id=1226127694 node_paths=PackedStringArray("player_owner_node")]
 script = ExtResource("4_216hs")
 player_owner_node = NodePath("..")
+
+[node name="stat_component" type="Node" parent="." index="6" unique_id=1317960060]
+script = ExtResource("5_kc5mp")
+character_stats = Array[ExtResource("6_x5qmc")]([SubResource("Resource_g44rq")])
+metadata/_custom_type_script = "uid://dsbwctqwupyjc"
+
+[node name="Hitbox" parent="stat_component" index="0" unique_id=961658061 instance=ExtResource("7_x5qmc")]
+
+[node name="Area2D" type="Area2D" parent="stat_component/Hitbox" index="1" unique_id=1787184481]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="stat_component/Hitbox/Area2D" index="0" unique_id=1337536059]
+shape = SubResource("CircleShape2D_x5qmc")
